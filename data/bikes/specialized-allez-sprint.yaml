@@ -1,0 +1,25 @@
+name: "Specialized Allez Sprint"
+short: "Allez Sprint"
+year: 2026
+build: "Comp, Shimano 105"
+stem_angle: -7
+stem_clamp_height: 40
+headset_cover: 15
+assumed: [stem_clamp_height]
+brand_checked: true
+bar_reach: 70
+seatpost_setback: 20
+sources:
+  - "https://www.specialized.com/us/en/allez-sprint-frameset/p/221508"
+  - "https://support.specialized.com/allez-sprint/en/features-compatibility/frame-fork"
+  - "https://www.bikedepot.com/product/specialized-allez-sprint-comp-569071-1.htm"
+  - "https://www.bicyclebarn.com/product/specialized-allez-sprint-comp-391565-1.htm"
+  - "https://www.bikeparts.com/BPCK136798/specialized-hds-sub-my22-allez-sprint-top-cover-nylon-hds-my21-allez-sprint-headset-cap-nylon"
+note: "Frame figures are from the brand. The stem, handlebar, crank, seatpost and headset cover are from shops, whose pages don't give a model year. The brand's own pages disagree on the head angles of 58 and 61; these are from its support page."
+sizes:
+  - { size: "49", stack: 508, reach: 378, head_angle: 71.75, seat_angle: 75.5, stem: 80, bar_width: 380, crank: 165 }
+  - { size: "52", stack: 520, reach: 383, head_angle: 72.5, seat_angle: 74, stem: 90, bar_width: 400, crank: 170 }
+  - { size: "54", stack: 537, reach: 387, head_angle: 73, seat_angle: 74, stem: 100, bar_width: 420, crank: 172.5 }
+  - { size: "56", stack: 558, reach: 398, head_angle: 73.5, seat_angle: 73.5, stem: 100, bar_width: 420, crank: 172.5 }
+  - { size: "58", stack: 584, reach: 405, head_angle: 73.5, seat_angle: 73.5, stem: 110, bar_width: 440, crank: 175 }
+  - { size: "61", stack: 605, reach: 411, head_angle: 74, seat_angle: 73, stem: 110, bar_width: 440, crank: 175 }
