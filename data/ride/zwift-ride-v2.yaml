@@ -1,0 +1,31 @@
+# The Zwift Ride v2. All lengths are in mm and angles in degrees.
+
+# false = the readings below are estimates. Zwift doesn't publish where the marks sit.
+# After measuring a real Ride, replace all nine and set this to true.
+measured: false
+
+# The numbers are the rows of the measurement sheet in Linear.
+readings:
+  seat_post_a_to_x: 266    # 1
+  bar_post_a_to_x: 164.8   # 2
+  slider_a_to_x: 148.6     # 3
+  floor_to_crank: 263      # 4
+  crank_to_bar: 387.73     # 5, bar post A, slider A
+  floor_to_bar: 864.58     # 6, bar post A, slider A
+  slider_rise: 12.43       # 7, how much higher the bar is at slider X than at slider A. 0 if flat
+  crank_to_saddle: 164.13  # 8, seat post A, clamp 0, rails centred
+  floor_to_saddle: 837.33  # 9, same set-up as 8
+
+# The handlebar's own reach, measured the way brands publish it: level from the bar centre at
+# the stem to the centre of the bar at the furthest forward point of the bend.
+# null = not measured. Zwift doesn't publish it. Until it is known, handlebar reach isn't corrected.
+bar_reach: null
+
+# From Zwift's v2 geometry chart, 09.2026.
+published:
+  post_angle: 73.5
+  bar_reach: [381, 490]
+  bar_stack: [559, 758]
+  saddle_y: [548, 830]
+  clamp_scale: [0, 20, 40, 60]
+  cranks: [160, 165, 170, 172.5, 175]
