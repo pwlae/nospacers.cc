@@ -1,0 +1,11 @@
+Copyright (c) 2026 the owner of No Spacers (https://github.com/pwlae).
+All rights reserved.
+
+This repository is public so that people can read it and contribute bike data.
+Except for the bike data, no permission is given to copy, change, publish or
+reuse the code, design or text in this repository, beyond what GitHub's Terms
+of Service allow.
+
+The bike data (the YAML files in data/bikes) is licensed separately, under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+See data/bikes/LICENSE.
