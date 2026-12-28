@@ -1,0 +1,23 @@
+name: "Specialized Tarmac SL8"
+short: "Tarmac SL8"
+year: 2026
+build: "Comp"
+stem_angle: -6
+stem_clamp_height: 40
+headset_cover: 8
+assumed: [stem_clamp_height]
+brand_checked: true
+bar_reach: null
+seatpost_setback: 15
+sources:
+  - "https://www.specialized.com/us/en/tarmac-sl8-comp-shimano-105-di2/p/4221578"
+  - "https://www.specialized.com/us/en/tarmac-sl8-frameset-fact-10r-carbon/p/216957"
+note: "Crank lengths are from shops."
+sizes:
+  - { size: "44", stack: 501, reach: 366, head_angle: 70.5, seat_angle: 75.5, stem: 70, bar_width: 360, crank: 165 }
+  - { size: "49", stack: 514, reach: 375, head_angle: 71.75, seat_angle: 75.5, stem: 80, bar_width: 380, crank: 165 }
+  - { size: "52", stack: 527, reach: 380, head_angle: 72.5, seat_angle: 74, stem: 90, bar_width: 400, crank: 170 }
+  - { size: "54", stack: 544, reach: 384, head_angle: 73, seat_angle: 74, stem: 100, bar_width: 420, crank: 172.5 }
+  - { size: "56", stack: 565, reach: 395, head_angle: 73.5, seat_angle: 73.5, stem: 100, bar_width: 420, crank: 172.5 }
+  - { size: "58", stack: 591, reach: 402, head_angle: 73.5, seat_angle: 73.5, stem: 110, bar_width: 440, crank: 175 }
+  - { size: "61", stack: 612, reach: 408, head_angle: 74, seat_angle: 73, stem: 110, bar_width: 440, crank: 175 }

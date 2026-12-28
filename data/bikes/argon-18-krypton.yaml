@@ -1,0 +1,24 @@
+name: "Argon 18 Krypton"
+short: "Krypton"
+year: 2025
+build: "Ultegra Di2"
+stem_angle: -6
+stem_clamp_height: 33.5
+headset_cover: null
+assumed: [stem_angle]
+brand_checked: true
+bar_reach: 80
+seatpost_setback: [15, 25]
+sources:
+  - "https://www.argon18.com/en-us/bikes/all-road/krypton/shimano-ultegra-di2"
+  - "https://storage.googleapis.com/argon18craft/files/Tech-Cards/2024/TechCard_Krypton_2024_Pro_364A_EN.pdf"
+  - "https://ykkbikes.com/content/2020-argon-18-krypton-cs-frameset"
+  - "https://www.biketiresdirect.com/product/fsa-energy-scr-compact-alloy-handlebar"
+note: "Seat angles are from the brand's 2024 tech card. The seatpost clamp reverses; its setback is from a shop, not Argon 18. The bar reach is also from a shop."
+sizes:
+  - { size: "XXS", stack: 523, reach: 357, head_angle: 70.6, seat_angle: 75.5, stem: 70, bar_width: 380, crank: 165 }
+  - { size: "XS", stack: 543, reach: 367, head_angle: 71.5, seat_angle: 74.9, stem: 80, bar_width: 380, crank: 170 }
+  - { size: "S", stack: 563, reach: 377, head_angle: 72.3, seat_angle: 74.3, stem: 90, bar_width: 400, crank: 170 }
+  - { size: "M", stack: 584, reach: 386, head_angle: 72.3, seat_angle: 73.7, stem: 100, bar_width: 400, crank: 172.5 }
+  - { size: "L", stack: 605, reach: 395, head_angle: 72.3, seat_angle: 73.1, stem: 110, bar_width: 420, crank: 172.5 }
+  - { size: "XL", stack: 628, reach: 406, head_angle: 72.8, seat_angle: 72.5, stem: 110, bar_width: 420, crank: 175 }

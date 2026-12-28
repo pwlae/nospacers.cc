@@ -1,0 +1,22 @@
+name: "Cervélo Soloist"
+short: "Soloist"
+year: 2027
+build: "105"
+stem_angle: -6
+stem_clamp_height: 40
+headset_cover: null
+assumed: [stem_angle, stem_clamp_height]
+brand_checked: true
+bar_reach: null
+seatpost_setback: null
+sources:
+  - "https://www.cervelo.com/products/soloist-force-axs-2027"
+  - "https://www.cervelo.com/pages/product-support/soloist-2026"
+note: "Stack, reach and seat angles match the brand's 2027 page. Its 2026 page gives different figures."
+sizes:
+  - { size: "48", stack: 496, reach: 369, head_angle: 71, seat_angle: 75, stem: 80, bar_width: 360, crank: 165 }
+  - { size: "51", stack: 520, reach: 377, head_angle: 72, seat_angle: 74, stem: 90, bar_width: 380, crank: 165 }
+  - { size: "54", stack: 545, reach: 383, head_angle: 73, seat_angle: 74, stem: 100, bar_width: 400, crank: 170 }
+  - { size: "56", stack: 568, reach: 391, head_angle: 73, seat_angle: 73, stem: 100, bar_width: 400, crank: 170 }
+  - { size: "58", stack: 591, reach: 400, head_angle: 73, seat_angle: 73, stem: 110, bar_width: 420, crank: 172.5 }
+  - { size: "61", stack: 611, reach: 408, head_angle: 73, seat_angle: 73, stem: 110, bar_width: 420, crank: 172.5 }

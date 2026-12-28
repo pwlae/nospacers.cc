@@ -1,0 +1,23 @@
+name: "Giant TCR Advanced 1"
+short: "TCR Advanced"
+year: 2026
+build: "Advanced 1"
+stem_angle: -10
+stem_clamp_height: 40
+headset_cover: null
+assumed: []
+brand_checked: true
+bar_reach: null
+seatpost_setback: [-5, 15]
+sources:
+  - "https://static.giant-bicycles.com/pdf/giant-tcr-advanced-1-en-gb-4160.pdf"
+  - "https://static.giant-bicycles.com/pdf/giant-tcr-advanced-1-pro-compact-is-is-4160.pdf"
+  - "https://www.giant-bicycles.com/gb/contact-aerolight-stem-2024"
+note: "The seatpost clamp reverses."
+sizes:
+  - { size: "XS", stack: 517, reach: 376, head_angle: 71, seat_angle: 74.5, stem: 80, bar_width: 380, crank: 165 }
+  - { size: "S", stack: 528, reach: 383, head_angle: 72.3, seat_angle: 74, stem: 90, bar_width: 380, crank: 165 }
+  - { size: "M", stack: 545, reach: 388, head_angle: 73, seat_angle: 73.5, stem: 100, bar_width: 400, crank: 170 }
+  - { size: "ML", stack: 562, reach: 393, head_angle: 73, seat_angle: 73, stem: 110, bar_width: 400, crank: 170 }
+  - { size: "L", stack: 581, reach: 402, head_angle: 73, seat_angle: 73, stem: 110, bar_width: 420, crank: 172.5 }
+  - { size: "XL", stack: 596, reach: 412, head_angle: 73, seat_angle: 72.5, stem: 120, bar_width: 420, crank: 172.5 }

@@ -1,0 +1,23 @@
+name: "Cannondale SuperSix EVO 5"
+short: "SuperSix EVO"
+year: 2026
+build: "SuperSix EVO 5"
+stem_angle: -6
+stem_clamp_height: 40
+headset_cover: null
+assumed: [stem_clamp_height]
+brand_checked: true
+bar_reach: null
+seatpost_setback: 0
+sources:
+  - "https://www.cannondale.com/en/bikes/road/race/supersix-evo/supersix-evo-5/2026"
+note: "The seatpost setback is 0 up to size 54 and 15 from size 56."
+sizes:
+  - { size: "44", stack: 495, reach: 373, head_angle: 70.9, seat_angle: 74.5, stem: 80, bar_width: 400, crank: 165 }
+  - { size: "48", stack: 508, reach: 376, head_angle: 71.2, seat_angle: 74, stem: 90, bar_width: 400, crank: 165 }
+  - { size: "50", stack: 520, reach: 379, head_angle: 71.2, seat_angle: 74, stem: 90, bar_width: 400, crank: 165 }
+  - { size: "52", stack: 532, reach: 383, head_angle: 71.2, seat_angle: 74, stem: 90, bar_width: 400, crank: 170 }
+  - { size: "54", stack: 545, reach: 387, head_angle: 71.2, seat_angle: 74, stem: 100, bar_width: 400, crank: 170 }
+  - { size: "56", stack: 565, reach: 393, head_angle: 73, seat_angle: 73.5, stem: 100, bar_width: 400, crank: 170, seatpost_setback: 15 }
+  - { size: "58", stack: 585, reach: 398, head_angle: 73, seat_angle: 73, stem: 110, bar_width: 420, crank: 172.5, seatpost_setback: 15 }
+  - { size: "61", stack: 615, reach: 406, head_angle: 73, seat_angle: 72.5, stem: 110, bar_width: 420, crank: 172.5, seatpost_setback: 15 }

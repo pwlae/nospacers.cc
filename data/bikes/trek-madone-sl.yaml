@@ -1,0 +1,21 @@
+name: "Trek Madone SL Gen 8"
+short: "Madone SL"
+year: 2025
+build: "SL 7"
+stem_angle: -7
+stem_clamp_height: 40
+headset_cover: null
+assumed: [stem_clamp_height]
+brand_checked: true
+bar_reach: null
+seatpost_setback: 0
+sources:
+  - "https://www.trekbikes.com/au/en_AU/bikes/road-bikes/performance-road-bikes/madone/madone-sl/madone-sl-7-gen-8/a/46220/"
+note: "Crank lengths are not confirmed."
+sizes:
+  - { size: "XS", stack: 507, reach: 370, head_angle: 71.6, seat_angle: 73.8, stem: 80, bar_width: 380, crank: null }
+  - { size: "S", stack: 530, reach: 378, head_angle: 72.2, seat_angle: 73.8, stem: 90, bar_width: 400, crank: null }
+  - { size: "M", stack: 546, reach: 384, head_angle: 72.9, seat_angle: 73.6, stem: 90, bar_width: 420, crank: null }
+  - { size: "ML", stack: 562, reach: 389, head_angle: 73.5, seat_angle: 73.4, stem: 100, bar_width: 420, crank: null }
+  - { size: "L", stack: 582, reach: 394, head_angle: 73.8, seat_angle: 73.4, stem: 100, bar_width: 420, crank: null }
+  - { size: "XL", stack: 610, reach: 402, head_angle: 73.9, seat_angle: 73.4, stem: 110, bar_width: 440, crank: null }
