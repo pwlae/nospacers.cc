@@ -196,8 +196,9 @@ export function matchBike(bike: Bike, rider: Rider, ride: Ride): Match {
   const crankX = longer * Math.cos(rad(bike.seatAngle));
   const crankY = longer * Math.sin(rad(bike.seatAngle));
 
-  // Move the Ride's bar so the hands end up in the same place when the two handlebars
-  // have a different reach. Without both figures there is nothing to compare.
+  // The target is the rider's reach to the hoods, so make up for any difference between the
+  // two handlebars' own reach. This assumes hoods of about the same length on both bikes.
+  // Without both figures there is nothing to compare, and the bar centre is matched instead.
   const barReachKnown = bike.barReach !== null && ride.barReach !== null;
   const barReachDifference = barReachKnown ? bike.barReach! - ride.barReach! : 0;
 

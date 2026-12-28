@@ -46,7 +46,7 @@ function explain(w: Warning): string {
     case "crank-unknown":
       return "The bike's crank length isn't known. Use the crank you would ride.";
     case "bar-reach-unknown":
-      return "Handlebar reach isn't known for both bikes, so it isn't corrected. Your hands could be about 10 mm out.";
+      return "This matches the bar centre, not your reach to the hoods, because handlebar reach isn't known for both bikes. Your hands could be about 10 mm out.";
   }
 }
 
@@ -62,6 +62,9 @@ for (const s of match.saddleForeAft) {
 }
 
 const notes = match.warnings.map(explain);
+if (!match.warnings.some((w) => w.code === "bar-reach-unknown")) {
+  notes.unshift("This matches your reach to the hoods, assuming hoods of about the same length on both bikes.");
+}
 if (file.assumed.length > 0) notes.push(`Assumed, not published: ${file.assumed.join(", ").replaceAll("_", " ")}.`);
 notes.push("Settings are the nearest marks. Even on a measured Ride they can be one mark out, so finish by feel.");
 if (!ride.measured) notes.push("The Ride's marks are estimates until a real Ride is measured.");

@@ -9,10 +9,11 @@ The project documents are in Linear, not in this public repository: team `Nospac
 ## Rules
 
 1. **Baseline:** a stock bike with no spacers under the stem, against a stock Zwift Ride v2, with the same pedals on both. Still count any headset cover that can't be removed.
-2. **Marks, not millimetres:** results are the nearest printed mark. Keep full precision inside the calculation and round once, at the end. Never claim millimetre precision.
-3. **Unknown stays unknown:** use `null` and show a warning. Don't fill in a guess.
-4. **Bike data is YAML**, one file per bike, following the rules in `CONTRIBUTING.md`.
-5. If the formula looks wrong, report it. Don't change it quietly.
+2. **Target:** the rider's reach to the hoods, worked out as bar centre plus the handlebar's published reach. Say so plainly wherever results are shown. While either reach is unknown, the bar centre is matched, and the result must say that.
+3. **Marks, not millimetres:** results are the nearest printed mark. Keep full precision inside the calculation and round once, at the end. Never claim millimetre precision.
+4. **Unknown stays unknown:** use `null` and show a warning. Don't fill in a guess.
+5. **Bike data is YAML**, one file per bike, following the rules in `CONTRIBUTING.md`.
+6. If the formula looks wrong, report it. Don't change it quietly.
 
 ## Code
 
